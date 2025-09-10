@@ -1,0 +1,310 @@
+.tsparticles-canvas {
+    filter: drop-shadow(0 0 8px #a259ff) brightness(1.1);
+}
+body {
+    font-family: 'Inter', 'Montserrat', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #181a20;
+    color: #f8f9fa;
+    line-height: 1.7;
+    font-size: 1.1rem;
+    letter-spacing: 0.02em;
+    transition: background 0.3s, color 0.3s;
+}
+
+header {
+    background-color: #23272f;
+    box-shadow: 0 2px 12px rgba(44, 130, 201, 0.08);
+    transition: background 0.3s;
+}
+
+body.dark-mode {
+    background-color: #181a20;
+    color: #f8f9fa;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+}
+
+.logo-img {
+    height: 40px;
+    width: auto;
+    display: block;
+    filter: drop-shadow(0 2px 6px #000) brightness(1.2);
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li a {
+    text-decoration: none;
+    color: #f8d90f;
+    font-weight: 700;
+    font-size: 1.08rem;
+    padding: 0.5rem 1rem;
+    letter-spacing: 0.04em;
+    transition: color 0.3s ease;
+    font-family: 'Montserrat', Arial, sans-serif;
+    border-radius: 8px;
+}
+
+nav li a:hover {
+    color: #ff9100;
+    background: #23272f;
+}
+
+body.dark-mode nav li a {
+    color: #f8f9fa;
+}
+
+section {
+    padding: 5rem 0;
+    background: transparent;
+}
+
+#hero {
+    background: linear-gradient(135deg, #23272f 0%, #181a20 100%);
+    color: #f8f9fa;
+    text-align: center;
+}
+
+#contact {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#contact .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    padding: 8rem 0 6rem 0;
+    border-bottom: 4px solid #ff9100;
+}
+
+body.dark-mode #hero {
+    background: #23272f;
+    color: #f8f9fa;
+    border-bottom: 4px solid #25d366;
+}
+
+#hero h2 {
+    font-size: 3rem;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 800;
+    color: #f8d90f;
+    letter-spacing: 0.06em;
+    margin-bottom: 1.5rem;
+}
+
+#hero p, #hero ul, #hero li {
+    color: #f8f9fa;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #ff9100;
+    color: #fff;
+    padding: 1rem 2.2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-family: 'Montserrat', Arial, sans-serif;
+    letter-spacing: 0.08em;
+    font-size: 1.08rem;
+    box-shadow: 0 2px 8px rgba(44, 130, 201, 0.08);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #25d366;
+    color: #23272f;
+    transform: translateY(-2px);
+}
+
+body.dark-mode .btn {
+    background-color: #25d366;
+    color: #23272f;
+}
+
+#about, #services, #contact {
+    text-align: center;
+}
+
+h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #f8d90f;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+}
+
+body.dark-mode h3 {
+    color: #fff !important;
+}
+
+.service-list {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.service-item {
+    background: rgba(40,44,52,0.85);
+    color: #f8f9fa;
+    font-family: 'Inter', Arial, sans-serif;
+    box-shadow: 0 4px 15px rgba(44, 130, 201, 0.08);
+    border-radius: 16px;
+    padding: 2rem 1.5rem;
+    min-width: 250px;
+    max-width: 340px;
+    margin-bottom: 2rem;
+    transition: box-shadow 0.3s;
+}
+
+body.dark-mode .service-item {
+    background-color: #23272f;
+    color: #f8f9fa;
+}
+
+.service-item h4 {
+    font-size: 1.5rem;
+    color: #ff9100;
+    margin-bottom: 1rem;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+body.dark-mode .service-item h4 {
+    color: #fff !important;
+}
+
+#contactForm {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#contactForm input, #contactForm textarea {
+    background: #23272f;
+    color: #f8f9fa;
+    border: 1px solid #444;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 1.08rem;
+    letter-spacing: 0.03em;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    padding: 1rem;
+}
+
+#contactForm input::placeholder, #contactForm textarea::placeholder {
+    color: #888;
+}
+
+footer {
+    background-color: #23272f;
+    color: #f8f9fa;
+    text-align: center;
+    padding: 2rem 0;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 1.05rem;
+    letter-spacing: 0.03em;
+    border-top: 2px solid #ff9100;
+}
+
+body.dark-mode footer {
+    background-color: #23272f;
+    color: #e4e6eb;
+}
+
+/* Gaya untuk Tombol WhatsApp di Hero Section */
+.whatsapp-btn {
+    background-color: #25d366; /* Warna hijau WhatsApp */
+    margin-top: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1fa04a;
+    transform: translateY(-2px);
+}
+
+.whatsapp-icon {
+    width: 24px; /* Ukuran ikon WhatsApp */
+    height: 24px;
+}
+
+/* Gaya untuk Ikon WhatsApp di Footer (opsional) */
+.footer-whatsapp-icon {
+    display: inline-block;
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.footer-whatsapp-icon img {
+    width: 30px; /* Ukuran ikon di footer */
+    height: 30px;
+}
+
+.footer-whatsapp-icon:hover {
+    transform: scale(1.1);
+}
+
+.mode-toggle {
+    position: fixed;
+    top: 18px;
+    right: 24px;
+    z-index: 2000;
+    background: #ff9100;
+    color: #fff;
+    border: none;
+    border-radius: 24px;
+    padding: 0.7rem 1.4rem;
+    font-size: 1rem;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(44,130,201,0.08);
+    transition: background 0.3s, color 0.3s;
+}
+
+body.dark-mode .mode-toggle {
+    background: #25d366;
+    color: #23272f;
+}
